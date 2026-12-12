@@ -4,6 +4,7 @@ description: "Mosquitero roto o que no ajusta: aprendé a cambiar la tela, armar
 date: "2026-11-26"
 slug: "como-arreglar-o-cambiar-mosquitero-ventana"
 category: "carpinteria"
+image: "/images/como-arreglar-o-cambiar-mosquitero-ventana.jpg"
 ---
 
 # Cómo arreglar o cambiar el mosquitero de una ventana: guía paso a paso

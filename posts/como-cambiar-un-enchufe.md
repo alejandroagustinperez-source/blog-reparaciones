@@ -3,6 +3,7 @@ title: "Cómo cambiar un enchufe paso a paso"
 description: "Aprendé a cambiar un enchufe de tu casa de manera segura. Guía completa con herramientas necesarias, pasos detallados y consejos de seguridad eléctrica."
 date: "2026-04-15"
 slug: "como-cambiar-un-enchufe"
+image: "/images/como-cambiar-un-enchufe.jpg"
 ---
 
 # Cómo cambiar un enchufe paso a paso

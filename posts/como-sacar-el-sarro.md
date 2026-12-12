@@ -4,6 +4,7 @@ description: "Aprendé cómo sacar el sarro de la pava, el inodoro, la ducha y l
 date: "2026-12-05"
 slug: "como-sacar-el-sarro"
 category: "plomeria"
+image: "/images/como-sacar-el-sarro.jpg"
 ---
 
 # Cómo sacar el sarro del inodoro, la pava, la ducha y las canillas

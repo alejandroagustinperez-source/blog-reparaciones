@@ -3,6 +3,7 @@ title: "Códigos de error del lavarropas: significado y soluciones"
 description: "Guía completa de códigos de error de lavarropas de las marcas más comunes en Argentina. Descubrí qué significa cada error y cómo solucionarlo."
 date: "2026-04-06"
 slug: "codigos-de-error-lavarropas"
+image: "/images/codigos-de-error-lavarropas.jpg"
 ---
 
 # Códigos de error del lavarropas: significado y soluciones

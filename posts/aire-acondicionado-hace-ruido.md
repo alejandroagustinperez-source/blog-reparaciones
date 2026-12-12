@@ -4,6 +4,7 @@ description: "Tu aire acondicionado hace ruido: zumbido, vibración, chasquidos 
 date: "2026-11-23"
 slug: "aire-acondicionado-hace-ruido"
 category: "electrodomesticos"
+image: "/images/aire-acondicionado-hace-ruido.jpg"
 ---
 
 # Aire acondicionado que hace ruido: por qué pasa y cómo solucionarlo

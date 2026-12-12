@@ -4,6 +4,7 @@ description: "¿Tu bomba de agua no arranca, zumba o no sube agua? Mirá las cau
 date: "2026-11-29"
 slug: "bomba-de-agua-no-arranca"
 category: "plomeria"
+image: "/images/bomba-de-agua-no-arranca.jpg"
 ---
 
 # Bomba de agua que no arranca o no sube agua: causas y cómo purgarla

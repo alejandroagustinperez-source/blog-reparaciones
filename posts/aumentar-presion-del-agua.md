@@ -4,6 +4,7 @@ description: "¿Sale poca agua de las canillas? Te mostramos las causas de la ba
 date: "2026-05-25"
 slug: "aumentar-presion-del-agua"
 category: "plomeria"
+image: "/images/aumentar-presion-del-agua.jpg"
 ---
 
 # Cómo aumentar la presión del agua en casa

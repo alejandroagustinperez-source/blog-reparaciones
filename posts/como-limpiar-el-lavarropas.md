@@ -4,6 +4,7 @@ description: "Aprendé cómo limpiar el lavarropas por dentro: tambor, goma, caj
 date: "2026-12-04"
 slug: "como-limpiar-el-lavarropas"
 category: "electrodomesticos"
+image: "/images/como-limpiar-el-lavarropas.jpg"
 ---
 
 # Cómo limpiar el lavarropas por dentro: guía paso a paso contra el mal olor

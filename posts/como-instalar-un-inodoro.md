@@ -3,6 +3,7 @@ title: "Cómo instalar un inodoro nuevo"
 description: "Cambiar el inodoro de tu casa es un trabajo sencillo si seguís los pasos correctos. Guía detallada de instalación con herramientas y consejos."
 date: "2026-04-08"
 slug: "como-instalar-un-inodoro"
+image: "/images/como-instalar-un-inodoro.jpg"
 ---
 
 # Cómo instalar un inodoro nuevo

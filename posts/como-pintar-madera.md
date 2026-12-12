@@ -4,6 +4,7 @@ description: "Aprendé cómo pintar madera paso a paso: lijado, masilla, fondo y
 date: "2026-12-08"
 slug: "como-pintar-madera"
 category: "carpinteria"
+image: "/images/como-pintar-madera.jpg"
 ---
 
 # Cómo pintar madera paso a paso: muebles, puertas y aberturas

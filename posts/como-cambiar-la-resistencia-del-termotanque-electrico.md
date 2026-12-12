@@ -4,6 +4,7 @@ description: "Cómo cambiar la resistencia de un termotanque eléctrico: cómo s
 date: "2026-11-28"
 slug: "como-cambiar-la-resistencia-del-termotanque-electrico"
 category: "electricidad"
+image: "/images/como-cambiar-la-resistencia-del-termotanque-electrico.jpg"
 ---
 
 # Cómo cambiar la resistencia de un termotanque eléctrico: cuándo hace falta y paso a paso

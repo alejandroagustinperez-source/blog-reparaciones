@@ -3,6 +3,7 @@ title: "Cómo elegir un detector de gas para tu hogar"
 description: "Los detectores de gas salvan vidas. Te ayudamos a elegir el mejor detector de gas natural o envasado para tu casa en Argentina."
 date: "2026-04-20"
 slug: "como-elegir-un-detector-de-gas"
+image: "/images/como-elegir-un-detector-de-gas.jpg"
 ---
 
 # Cómo elegir un detector de gas para tu hogar

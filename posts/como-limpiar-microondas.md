@@ -3,6 +3,7 @@ title: "Cómo limpiar el microondas correctamente"
 description: "Aprendé a limpiar tu microondas en profundidad, eliminar malos olores y mantenerlo en perfecto estado con productos caseros y técnicas sencillas."
 date: "2026-03-25"
 slug: "como-limpiar-microondas"
+image: "/images/como-limpiar-microondas.jpg"
 ---
 
 # Cómo limpiar el microondas correctamente

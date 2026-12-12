@@ -3,6 +3,7 @@ title: "Cómo cambiar los flexibles de agua"
 description: "Los flexibles de agua tienen fecha de vencimiento. Te mostramos cuándo cambiarlos y cómo hacerlo de manera segura para evitar inundaciones."
 date: "2026-03-15"
 slug: "como-cambiar-flexibles-de-agua"
+image: "/images/como-cambiar-flexibles-de-agua.jpg"
 ---
 
 # Cómo cambiar los flexibles de agua

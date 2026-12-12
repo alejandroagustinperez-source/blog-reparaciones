@@ -4,6 +4,7 @@ description: "¿Tu ducha eléctrica no calienta el agua? Mirá las causas más c
 date: "2026-12-01"
 slug: "ducha-electrica-no-calienta"
 category: "electricidad"
+image: "/images/ducha-electrica-no-calienta.jpg"
 ---
 
 # Ducha eléctrica que no calienta: causas y cómo arreglarla con seguridad

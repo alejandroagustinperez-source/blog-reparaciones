@@ -4,6 +4,7 @@ description: "Aprendé cómo pintar una pared con rodillo paso a paso: preparaci
 date: "2026-12-07"
 slug: "como-pintar-una-pared"
 category: "carpinteria"
+image: "/images/como-pintar-una-pared.jpg"
 ---
 
 # Cómo pintar una pared con rodillo paso a paso (y que quede sin marcas)

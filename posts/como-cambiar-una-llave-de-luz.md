@@ -3,6 +3,7 @@ title: "Cómo cambiar una llave de luz"
 description: "Cambiar una llave de luz es más fácil de lo que pensás. Te mostramos los tipos de llaves que existen y cómo reemplazarlas paso a paso."
 date: "2026-04-05"
 slug: "como-cambiar-una-llave-de-luz"
+image: "/images/como-cambiar-una-llave-de-luz.jpg"
 ---
 
 # Cómo cambiar una llave de luz

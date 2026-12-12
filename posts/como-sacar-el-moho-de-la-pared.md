@@ -4,6 +4,7 @@ description: "Cómo sacar el moho de la pared, el baño y el techo de forma segu
 date: "2026-11-25"
 slug: "como-sacar-el-moho-de-la-pared"
 category: "humedad"
+image: "/images/como-sacar-el-moho-de-la-pared.jpg"
 ---
 # Cómo sacar el moho de la pared, el baño y el techo: guía paso a paso
 

@@ -3,6 +3,7 @@ title: "Cómo destapar un inodoro sin dañarlo"
 description: "Guía completa para destapar un inodoro usando métodos caseros y herramientas profesionales. Soluciones para todo tipo de obstrucciones."
 date: "2026-04-25"
 slug: "como-destapar-un-inodoro"
+image: "/images/como-destapar-un-inodoro.jpg"
 ---
 
 # Cómo destapar un inodoro sin dañarlo

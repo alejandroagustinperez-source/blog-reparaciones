@@ -4,6 +4,7 @@ description: "Aprendé cómo limpiar el horno de la cocina o eléctrico: grasa p
 date: "2026-12-10"
 slug: "como-limpiar-el-horno"
 category: "electrodomesticos"
+image: "/images/como-limpiar-el-horno.jpg"
 ---
 
 # Cómo limpiar el horno: de la cocina o eléctrico, y el vidrio, paso a paso

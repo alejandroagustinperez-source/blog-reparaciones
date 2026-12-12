@@ -3,6 +3,7 @@ title: "Cómo instalar una térmica en tu casa"
 description: "Guía para instalar un interruptor termomagnético (térmica) en el tablero eléctrico de tu hogar. Todo lo que necesitás saber para hacerlo bien."
 date: "2026-04-10"
 slug: "como-instalar-una-termica"
+image: "/images/como-instalar-una-termica.jpg"
 ---
 
 # Cómo instalar una térmica en tu casa

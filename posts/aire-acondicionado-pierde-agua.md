@@ -4,6 +4,7 @@ description: "¿Por qué pierde agua el aire acondicionado de adentro? Conocé l
 date: "2026-11-17"
 slug: "aire-acondicionado-pierde-agua"
 category: "electrodomesticos"
+image: "/images/aire-acondicionado-pierde-agua.jpg"
 ---
 
 # Aire acondicionado que pierde agua por la unidad interior: causas y cómo arreglarlo

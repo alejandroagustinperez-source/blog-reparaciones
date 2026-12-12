@@ -4,6 +4,7 @@ description: "Aire acondicionado que no prende ni da señales de vida: revisá t
 date: "2026-11-27"
 slug: "aire-acondicionado-no-prende"
 category: "electrodomesticos"
+image: "/images/aire-acondicionado-no-prende.jpg"
 ---
 
 # Aire acondicionado que no prende: causas y qué revisar antes de llamar al técnico
