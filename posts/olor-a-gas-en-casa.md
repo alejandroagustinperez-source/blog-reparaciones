@@ -4,6 +4,7 @@ description: "¿Sentís olor a gas en casa? Los pasos de seguridad inmediatos, l
 date: "2026-11-16"
 slug: "olor-a-gas-en-casa"
 category: "gas"
+image: "/images/olor-a-gas-en-casa.jpg"
 ---
 
 # Olor a gas en casa: qué hacer ahora mismo y cómo encontrar la pérdida

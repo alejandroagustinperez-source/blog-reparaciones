@@ -4,6 +4,7 @@ description: "¿Tenés olor a cloaca en el baño? Descubrí las 8 causas más co
 date: "2026-11-30"
 slug: "olor-a-cloaca-en-el-bano"
 category: "plomeria"
+image: "/images/olor-a-cloaca-en-el-bano.jpg"
 ---
 
 # Olor a cloaca en el baño: 8 causas y cómo sacarlo de una vez

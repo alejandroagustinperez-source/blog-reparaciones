@@ -4,6 +4,7 @@ description: "¿Tu lavavajillas no lava bien y los platos salen sucios u opacos?
 date: "2026-11-22"
 slug: "lavavajillas-no-lava-bien"
 category: "electrodomesticos"
+image: "/images/lavavajillas-no-lava-bien.jpg"
 ---
 
 # Lavavajillas que no lava bien: 9 causas y cómo solucionarlo

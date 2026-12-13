@@ -4,6 +4,7 @@ description: "Qué hacer ante un cortocircuito en casa: cómo reconocerlo, qué 
 date: "2026-11-15"
 slug: "que-hacer-ante-un-cortocircuito-en-casa"
 category: "electricidad"
+image: "/images/que-hacer-ante-un-cortocircuito-en-casa.jpg"
 ---
 
 # Cortocircuito en casa: qué es, por qué pasa y qué hacer paso a paso

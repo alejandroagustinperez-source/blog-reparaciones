@@ -3,6 +3,7 @@ title: "Problemas eléctricos comunes en casa y cómo solucionarlos"
 description: "Los problemas eléctricos más frecuentes en hogares argentinos: cortocircuitos, saltan las térmicas, enchufes que no funcionan y más."
 date: "2026-03-28"
 slug: "problemas-electricos-comunes-en-casa"
+image: "/images/problemas-electricos-comunes-en-casa.jpg"
 ---
 
 # Problemas eléctricos comunes en casa y cómo solucionarlos

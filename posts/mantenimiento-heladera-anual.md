@@ -3,6 +3,7 @@ title: "Mantenimiento anual de la heladera"
 description: "Alargá la vida útil de tu heladera con este mantenimiento anual. Limpieza de serpentinas, revisión de burletes y consejos prácticos para evitar reparaciones costosas."
 date: "2026-04-14"
 slug: "mantenimiento-heladera-anual"
+image: "/images/mantenimiento-heladera-anual.jpg"
 ---
 
 # Mantenimiento anual de la heladera

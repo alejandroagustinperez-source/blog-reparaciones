@@ -3,6 +3,7 @@ title: "Reparar heladera que no enfría: causas y soluciones"
 description: "¿Tu heladera dejó de enfriar? Te explicamos las causas más comunes y cómo solucionarlas antes de llamar al técnico."
 date: "2026-05-10"
 slug: "reparar-heladera-que-no-enfria"
+image: "/images/reparar-heladera-que-no-enfria.jpg"
 ---
 
 # Reparar heladera que no enfría: causas y soluciones

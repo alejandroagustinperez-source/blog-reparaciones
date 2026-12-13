@@ -3,6 +3,7 @@ title: "Problemas comunes del lavarropas y cómo arreglarlos"
 description: "¿El lavarropas no centrifuga, no desagota o hace ruido? Aprendé a diagnosticar y reparar las fallas más frecuentes vos mismo."
 date: "2026-05-03"
 slug: "problemas-comunes-lavarropas"
+image: "/images/problemas-comunes-lavarropas.jpg"
 ---
 
 # Problemas comunes del lavarropas y cómo arreglarlos

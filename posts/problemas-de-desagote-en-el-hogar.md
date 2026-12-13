@@ -3,6 +3,7 @@ title: "Problemas de desagote en el hogar: causas y soluciones"
 description: "Los problemas de desagote son comunes en casas argentinas. Aprendé a identificar las causas y solucionarlos antes de llamar al plomero."
 date: "2026-03-30"
 slug: "problemas-de-desagote-en-el-hogar"
+image: "/images/problemas-de-desagote-en-el-hogar.jpg"
 ---
 
 # Problemas de desagote en el hogar: causas y soluciones

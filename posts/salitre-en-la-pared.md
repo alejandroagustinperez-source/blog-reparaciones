@@ -4,6 +4,7 @@ description: "Salitre en la pared: aprendé por qué aparece ese polvillo blanco
 date: "2026-11-24"
 slug: "salitre-en-la-pared"
 category: "humedad"
+image: "/images/salitre-en-la-pared.jpg"
 ---
 
 # Salitre en la pared: cómo sacarlo y evitar que vuelva a aparecer

@@ -4,6 +4,7 @@ description: "¿Tu lavarropas pierde agua por abajo o por la puerta? Conocé las
 date: "2026-12-02"
 slug: "lavarropas-pierde-agua"
 category: "electrodomesticos"
+image: "/images/lavarropas-pierde-agua.jpg"
 ---
 
 # Lavarropas que pierde agua: 8 causas y cómo arreglarlo vos mismo

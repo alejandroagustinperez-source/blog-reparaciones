@@ -3,6 +3,7 @@ title: "Cómo reparar pérdidas de agua en casa"
 description: "Las pérdidas de agua pueden causar graves daños. Te enseñamos a detectar y reparar fugas en cañerías, uniones y artefactos del hogar."
 date: "2026-04-18"
 slug: "reparar-perdidas-de-agua-en-casa"
+image: "/images/reparar-perdidas-de-agua-en-casa.jpg"
 ---
 
 # Cómo reparar pérdidas de agua en casa

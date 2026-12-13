@@ -4,6 +4,7 @@ description: "Limpiar los filtros del aire acondicionado mejora el rendimiento y
 date: "2026-05-15"
 slug: "limpiar-filtros-aire-acondicionado"
 category: "electrodomesticos"
+image: "/images/limpiar-filtros-aire-acondicionado.jpg"
 ---
 
 # Cómo limpiar los filtros del aire acondicionado

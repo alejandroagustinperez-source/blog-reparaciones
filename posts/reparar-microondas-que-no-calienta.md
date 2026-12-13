@@ -3,6 +3,7 @@ title: "Reparar microondas que no calienta"
 description: "Si tu microondas enciende, gira el plato y prende la luz, pero no calienta la comida, puede tener solución. Te mostramos las posibles causas y cómo diagnosticarlas de manera segura."
 date: "2026-04-22"
 slug: "reparar-microondas-que-no-calienta"
+image: "/images/reparar-microondas-que-no-calienta.jpg"
 ---
 
 # Reparar microondas que no calienta

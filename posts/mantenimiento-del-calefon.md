@@ -3,6 +3,7 @@ title: "Mantenimiento básico del calefón"
 description: "El mantenimiento del calefón es clave para su buen funcionamiento y seguridad. Aprendé a limpiar los quemadores, revisar la llama y detectar problemas."
 date: "2026-05-05"
 slug: "mantenimiento-del-calefon"
+image: "/images/mantenimiento-del-calefon.jpg"
 ---
 
 # Mantenimiento básico del calefón

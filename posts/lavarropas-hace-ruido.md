@@ -4,6 +4,7 @@ description: "¿Tu lavarropas hace ruido al lavar o centrifugar? Descubrí las c
 date: "2026-11-21"
 slug: "lavarropas-hace-ruido"
 category: "electrodomesticos"
+image: "/images/lavarropas-hace-ruido.jpg"
 ---
 
 # Lavarropas que hace ruido: por qué pasa y cómo arreglarlo
