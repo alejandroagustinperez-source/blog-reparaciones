@@ -3,7 +3,7 @@ title: "Cómo destapar una pileta de cocina tapada en 5 minutos"
 description: "Guía paso a paso para argentinos: destapá la pileta de la cocina en minutos con métodos caseros que funcionan. Ahorrate $25.000 del plomero con estas soluciones simples."
 date: "2026-05-29"
 category: "plomeria"
-image: ""
+image: "/images/destapar-pileta-cocina.jpg"
 ---
 
 ## El agua que no se va

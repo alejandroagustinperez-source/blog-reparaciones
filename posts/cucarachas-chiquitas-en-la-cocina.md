@@ -4,6 +4,7 @@ description: "¿Aparecen cucarachas chiquitas en la cocina? Cómo reconocer la c
 date: "2026-12-13"
 slug: "cucarachas-chiquitas-en-la-cocina"
 category: "general"
+image: "/images/cucarachas-chiquitas-en-la-cocina.jpg"
 ---
 
 ## Respuesta rápida

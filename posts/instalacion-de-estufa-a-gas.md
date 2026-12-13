@@ -3,6 +3,7 @@ title: "Instalación de estufa a gas: lo que hay que saber"
 description: "Todo lo que necesitás saber antes de instalar una estufa a gas en tu casa. Requisitos, ventilación, distancias mínimas y consejos de seguridad."
 date: "2026-04-02"
 slug: "instalacion-de-estufa-a-gas"
+image: "/images/instalacion-de-estufa-a-gas.jpg"
 ---
 
 # Instalación de estufa a gas: lo que hay que saber

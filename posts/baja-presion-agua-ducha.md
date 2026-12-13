@@ -3,7 +3,7 @@ title: "Por qué baja la presión del agua en la ducha y cómo solucionarlo"
 description: "Guía paso a paso para argentinos: recuperá la presión del agua en la ducha limpiando los filtros y revisando las cañerías. Ahorrate la visita del plomero con estas soluciones simples."
 date: "2026-05-28"
 category: "plomeria"
-image: ""
+image: "/images/baja-presion-agua-ducha.jpg"
 ---
 
 ## El chorro que ya no es lo que era

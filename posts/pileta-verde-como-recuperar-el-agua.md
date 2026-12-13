@@ -4,6 +4,7 @@ description: "Pileta verde: por qué el agua se pone así y cómo recuperarla pa
 date: "2026-12-12"
 slug: "pileta-verde-como-recuperar-el-agua"
 category: "plomeria"
+image: "/images/pileta-verde-como-recuperar-el-agua.jpg"
 ---
 
 # Pileta verde: cómo recuperar el agua y dejarla cristalina paso a paso

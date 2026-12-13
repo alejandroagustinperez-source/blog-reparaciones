@@ -3,7 +3,7 @@ title: "Cómo pintar una pared con humedad sin que vuelva a aparecer"
 description: "Guía paso a paso para argentinos: eliminá la humedad de las paredes y pintalas de forma definitiva. Sin filtraciones, sin manchas, sin tener que retocar cada seis meses. Métodos que funcionan en casas argentinas."
 date: "2026-05-31"
 category: "humedad"
-image: ""
+image: "/images/pintar-pared-con-humedad.jpg"
 ---
 
 ## Esa mancha que vuelve siempre
