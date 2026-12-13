@@ -4,6 +4,7 @@ description: "Tu freezer no congela o se llena de escarcha: descubrí las causas
 date: "2026-12-06"
 slug: "freezer-no-congela"
 category: "electrodomesticos"
+image: "/images/freezer-no-congela.jpg"
 ---
 
 # Freezer que no congela o no enfría: causas, cómo descongelarlo y cuándo llamar al técnico

@@ -4,6 +4,7 @@ description: "¿Una hornalla de la cocina no prende o prende con llama amarilla?
 date: "2026-05-18"
 slug: "hornalla-no-prende-bien"
 category: "gas"
+image: "/images/hornalla-no-prende-bien.jpg"
 ---
 
 # Por qué la hornalla no prende bien y cómo solucionarlo

@@ -4,6 +4,7 @@ description: "¿El flotante de tanque de agua no corta, rebalsa o no deja entrar
 date: "2026-12-03"
 slug: "flotante-de-tanque-de-agua"
 category: "plomeria"
+image: "/images/flotante-de-tanque-de-agua.jpg"
 ---
 
 # Flotante de tanque de agua: cómo regularlo, arreglarlo o cambiarlo

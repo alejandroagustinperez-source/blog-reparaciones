@@ -4,6 +4,7 @@ description: "Aprendé cómo sacar el óxido de la parrilla, las herramientas, l
 date: "2026-12-12"
 slug: "como-sacar-el-oxido"
 category: "humedad"
+image: "/images/como-sacar-el-oxido.jpg"
 ---
 
 # Cómo sacar el óxido: parrilla, herramientas, rejas y otros metales

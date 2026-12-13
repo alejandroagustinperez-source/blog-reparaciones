@@ -4,6 +4,7 @@ description: "¿Tu heladera pierde agua por abajo o se forma un charco en el pis
 date: "2026-11-21"
 slug: "heladera-pierde-agua"
 category: "electrodomesticos"
+image: "/images/heladera-pierde-agua.jpg"
 ---
 
 # Heladera que pierde agua por abajo: causas y cómo solucionarlo

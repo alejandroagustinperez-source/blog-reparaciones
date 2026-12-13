@@ -4,6 +4,7 @@ description: "Una heladera ruidosa puede ser señal de algún problema. Te expli
 date: "2026-05-12"
 slug: "heladera-hace-ruido"
 category: "electrodomesticos"
+image: "/images/heladera-hace-ruido.jpg"
 ---
 
 # Qué hacer si la heladera hace ruido

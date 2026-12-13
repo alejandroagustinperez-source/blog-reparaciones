@@ -3,6 +3,7 @@ title: "Diferencia entre disyuntor diferencial y térmica"
 description: "¿Cuál es la diferencia entre un disyuntor diferencial y una térmica? Te explicamos para qué sirve cada uno y por qué son importantes en tu casa."
 date: "2026-03-20"
 slug: "diferencial-vs-termica-diferencias"
+image: "/images/diferencial-vs-termica-diferencias.jpg"
 ---
 
 # Diferencia entre disyuntor diferencial y térmica

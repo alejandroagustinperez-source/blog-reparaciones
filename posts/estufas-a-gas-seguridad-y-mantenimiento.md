@@ -3,6 +3,7 @@ title: "Estufas a gas: seguridad y mantenimiento"
 description: "Guía completa para mantener tu estufa a gas en óptimas condiciones. Consejos de seguridad, limpieza de quemadores y detección de fallas comunes."
 date: "2026-04-28"
 slug: "estufas-a-gas-seguridad-y-mantenimiento"
+image: "/images/estufas-a-gas-seguridad-y-mantenimiento.jpg"
 ---
 
 # Estufas a gas: seguridad y mantenimiento

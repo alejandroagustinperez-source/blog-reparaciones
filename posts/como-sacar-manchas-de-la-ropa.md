@@ -4,6 +4,7 @@ description: "Cómo sacar manchas de la ropa blanca y de color: aceite, vino, sa
 date: "2026-12-09"
 slug: "como-sacar-manchas-de-la-ropa"
 category: "electrodomesticos"
+image: "/images/como-sacar-manchas-de-la-ropa.jpg"
 ---
 
 # Cómo sacar manchas de la ropa: blanca y de color, paso a paso
