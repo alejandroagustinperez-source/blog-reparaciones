@@ -153,44 +153,12 @@ export default async function BlogPostPage({ params }: Props) {
               </p>
             </header>
 
-            <div className="my-6">
-              <ins
-                className="adsbygoogle"
-                style={{ display: "block" }}
-                data-ad-client="ca-pub-3023638239005262"
-                data-ad-slot="AD_SLOT_1"
-                data-ad-format="auto"
-                data-full-width-responsive="true"
-              />
-              <script
-                dangerouslySetInnerHTML={{
-                  __html: "(adsbygoogle = window.adsbygoogle || []).push({});",
-                }}
-              />
-            </div>
-
             <div className="article-content mx-auto max-w-[700px]">
               <Markdown content={post.content} />
             </div>
 
             <div className="mx-auto mt-8 max-w-[700px]">
               <HelpfulButtons />
-            </div>
-
-            <div className="mx-auto mt-8 max-w-[700px]">
-              <ins
-                className="adsbygoogle"
-                style={{ display: "block" }}
-                data-ad-client="ca-pub-3023638239005262"
-                data-ad-slot="AD_SLOT_2"
-                data-ad-format="auto"
-                data-full-width-responsive="true"
-              />
-              <script
-                dangerouslySetInnerHTML={{
-                  __html: "(adsbygoogle = window.adsbygoogle || []).push({});",
-                }}
-              />
             </div>
           </article>
 
