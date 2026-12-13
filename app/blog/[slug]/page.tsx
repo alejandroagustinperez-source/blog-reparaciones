@@ -7,6 +7,7 @@ import { ReadingProgress } from "@/components/reading-progress";
 import { TableOfContents } from "@/components/table-of-contents";
 import { HelpfulButtons } from "@/components/helpful-buttons";
 import { RelatedPosts } from "@/components/related-posts";
+import { VisitCounter } from "@/components/visit-counter";
 
 const siteUrl = "https://blog.reparacionessimplesdelhogar.com.ar";
 
@@ -112,6 +113,7 @@ export default async function BlogPostPage({ params }: Props) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
+      <VisitCounter slug={slug} />
       <ReadingProgress />
 
       {post.image && (
