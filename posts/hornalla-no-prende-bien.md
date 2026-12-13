@@ -1,13 +1,22 @@
 ---
-title: "Por qué la hornalla no prende bien y cómo solucionarlo"
-description: "¿Una hornalla de la cocina no prende o prende con llama amarilla? Las causas más comunes y cómo limpiar los quemadores y reparar el encendido."
+title: "La hornalla no prende o no queda prendida: causas y solución"
+description: "¿La hornalla no prende, no queda prendida o sale con llama naranja? Mirá la causa según el síntoma y qué podés revisar vos antes de llamar al gasista."
 date: "2026-05-18"
 slug: "hornalla-no-prende-bien"
 category: "gas"
 image: "/images/hornalla-no-prende-bien.jpg"
 ---
 
-# Por qué la hornalla no prende bien y cómo solucionarlo
+## Respuesta rápida según lo que te pasa
+
+| Qué pasa | Lo más probable | Qué hacer primero |
+|---|---|---|
+| Prende pero se apaga al soltar la perilla | Termocupla (válvula de seguridad) sucia o gastada | Mantener apretada 10 a 15 segundos y limpiar la punta metálica |
+| No hace chispa | Encendedor húmedo o sucio | Secar y limpiar; probar con un fósforo |
+| Hace chispa pero no prende | Orificios del quemador tapados o tapa mal puesta | Limpiar el quemador y volver a asentarlo |
+| Llama amarilla o naranja | Falta de aire en la mezcla o suciedad | Limpiar; si sigue, llamar al gasista |
+
+**Si sentís olor a gas, no prendas nada:** cerrá la llave, ventilá y llamá a la distribuidora o a un gasista matriculado. Más en [olor a gas en casa](/blog/olor-a-gas-en-casa).
 
 ¿Te pasó que vas a cocinar unos fideos y una de las hornallas no prende, o prende pero con una llama naranja y débil que no calienta nada? Es uno de esos problemas de la casa que aparecen de repente y te arruinan el día. Por suerte, en la mayoría de los casos la solución es sencilla y no requiere llamar al técnico. Acá te contamos por qué las hornallas dejan de funcionar bien y cómo arreglarlas vos mismo.
 

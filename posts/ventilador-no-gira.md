@@ -1,12 +1,21 @@
 ---
-title: "Ventilador que prende pero no gira: causas y cómo arreglarlo"
-description: "Ventilador que no gira o hace ruido pero no arranca: las causas más comunes (capacitor, eje, suciedad) y cómo revisarlas paso a paso, de forma segura."
+title: "Mi ventilador prende pero no gira: causas y cómo arreglarlo"
+description: "¿El ventilador zumba, hace ruido o prende y no gira? Encontrá la causa según el síntoma y qué podés arreglar vos, paso a paso y con seguridad."
 date: "2026-11-19"
 slug: "ventilador-no-gira"
 category: "electricidad"
 ---
 
-# Ventilador que prende pero no gira: causas y cómo arreglarlo
+## Respuesta rápida
+
+**Desenchufalo** y girá las aspas con la mano:
+
+| Qué notás | Lo más probable | Ir a |
+|---|---|---|
+| Están duras o frenadas | Suciedad o eje seco | [Limpieza](#2-polvo-pelusa-y-suciedad-acumulada) y [eje](#3-eje-seco-o-buje-gastado) |
+| Giran libres, zumba y no arranca | Capacitor gastado | [Capacitor](#4-el-capacitor-la-causa-mas-comun-cuando-zumba-pero-no-arranca) |
+| Anda en una velocidad y en otra no | Selector o llave | [Selector](#5-el-selector-de-velocidades-o-la-llave) |
+| No hace ningún ruido | No le llega corriente o hay un cable suelto | [Cables](#6-cables-sueltos-empalmes-flojos-o-cortados) |
 
 Llega el calor, sacás el ventilador del placard o lo prendés después de meses y pasa lo peor: zumba, hace ruido, quizás vibra un poco, pero **el ventilador no gira**. O gira apenas, lento, como si le costara. Es una de las consultas que más suben en Argentina cuando empieza la temporada de calor, y la buena noticia es que muchas veces tiene arreglo simple y barato.
 

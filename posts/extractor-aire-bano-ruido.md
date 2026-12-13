@@ -1,10 +1,21 @@
 ---
-title: "Por qué el extractor de aire del baño hace ruido y cómo arreglarlo"
-description: "Guía paso a paso para argentinos: arreglá el extractor de baño que suena como un tractor, que vibra, que no tira aire o que directamente dejó de andar. Todo sin llamar al técnico ni comprar uno nuevo."
+title: "El extractor del baño hace mucho ruido: cómo arreglarlo"
+description: "¿El extractor del baño chirría, vibra o zumba? Según el ruido sabés qué le pasa. Limpiarlo y ajustarlo suele llevar pocos minutos."
 date: "2026-06-10"
 category: "electrodomesticos"
 image: "/images/extractor-aire-bano-ruido.jpg"
 ---
+
+## Respuesta rápida según el ruido
+
+| Qué escuchás | Lo más probable | Qué hacer |
+|---|---|---|
+| Chirrido agudo | Eje o rodamiento seco | Limpiar y lubricar |
+| Traqueteo o vibración | Tornillos o tapa flojos | Ajustar |
+| Zumbido y no gira | Motor trabado o capacitor | Destrabar; si sigue, cambiar el extractor |
+| Roce y aspas lentas | Algo toca las aspas o hay pelusa | Limpiar |
+
+**Antes de abrirlo, cortá la térmica.** Apagar la llave de luz no alcanza.
 
 ## Ese ruido infernal cada vez que prendés la luz del baño
 

@@ -1,13 +1,24 @@
 ---
-title: "Por qué el aire acondicionado no enfría y cómo solucionarlo"
-description: "El aire acondicionado no enfría: descubrí las causas más comunes, qué podés revisar vos en 10 minutos y cuándo llamar al técnico antes de que llegue el calor."
+title: "Mi aire acondicionado no enfría: causas y qué revisar"
+description: "¿El aire solo ventila, se apaga solo, se congela o no tira agua? Qué revisar en 10 minutos, cuándo llamar al técnico y cuánto puede costar."
 date: "2026-11-14"
 slug: "aire-acondicionado-no-enfria"
 category: "electrodomesticos"
 image: "/images/aire-acondicionado-no-enfria.jpg"
 ---
 
-# Por qué el aire acondicionado no enfría y cómo solucionarlo
+## Respuesta rápida según lo que te pasa
+
+| Qué pasa | Lo más probable | Qué hacer |
+|---|---|---|
+| Solo ventila | Modo equivocado o compresor que no arranca | Poner modo frío, bajar a 24° y esperar unos minutos |
+| Enfría poco y sale poco aire | Filtros tapados | [Limpiar los filtros](/blog/limpiar-filtros-aire-acondicionado) |
+| Se prende y se apaga solo | Corte normal del termostato, equipo recalentado o baja tensión | Revisar filtros y unidad exterior |
+| Se congela | Poco paso de aire o falta de gas | Apagar, dejar descongelar y limpiar filtros |
+| No tira agua y no enfría | El compresor no trabaja o falta gas | Llamar al técnico |
+| Tira agua para adentro | Desagote tapado o doblado | [Aire que pierde agua](/blog/aire-acondicionado-pierde-agua) |
+
+Que no salga agua por la manguera **puede ser normal** si el día está seco y el equipo enfría bien.
 
 ## Introducción
 
@@ -106,18 +117,6 @@ Señales típicas de que puede haber falta de gas:
 
 Un punto clave: **el gas refrigerante no se consume**. Si hay poco gas, es porque hay una pérdida en algún lado. Por eso recargar sin reparar la fuga solo sirve unos meses. Un buen técnico busca la pérdida, la repara y después recarga.
 
-## Tabla rápida: síntomas y causas probables
-
-| Qué pasa | Causa probable | Qué hacer |
-|---|---|---|
-| Sopla aire pero no enfría nada | Modo equivocado o temperatura mal programada | Revisar modo frío y pilas del control |
-| Enfría poco y el caudal de aire es débil | Filtros sucios | Limpiar filtros |
-| Enfría poco y la unidad exterior está sucia | Condensadora obstruida | Despejar y limpiar con cuidado |
-| Hielo en la unidad o en los caños | Poco aire o falta de gas | Apagar, descongelar y llamar al técnico si vuelve |
-| Gotea agua adentro de casa | Drenaje tapado | Revisar manguera o pedir limpieza |
-| La térmica salta | Problema eléctrico o compresor exigido | No insistir, llamar a un electricista o técnico |
-| Aire apenas fresco, siseo, manchas de aceite | Pérdida de gas refrigerante | Técnico con equipo de refrigeración |
-
 ## Cuándo llamar a un profesional
 
 Hay tareas que podés hacer vos y otras que no. Conviene llamar a un técnico en refrigeración cuando:
@@ -129,6 +128,15 @@ Hay tareas que podés hacer vos y otras que no. Conviene llamar a un técnico en
 - La térmica salta de forma repetida.
 
 Un electricista matriculado es lo indicado si el problema parece de la instalación (cables, tablero, tomas) y no del equipo. Y si el aire todavía tiene garantía, antes de abrir nada llamá al servicio oficial para no perder la cobertura.
+
+## Cuánto puede costar el arreglo
+
+Valores de mano de obra de referencia en Argentina, según el [informe de Todo Resuelto de diciembre de 2026](https://todoresuelto.com/informe-precios-hogar/2026-12). Cambian según la zona y el equipo, así que pedí presupuesto antes.
+
+| Trabajo | Rango |
+|---|---|
+| Service de split | $90.000 a $160.000 |
+| Carga de gas | $80.000 a $150.000 |
 
 ## Cómo evitar que vuelva a pasar
 
