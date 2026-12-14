@@ -62,6 +62,7 @@ export function Footer() {
 
         <div className="mt-10 border-t border-white/10 pt-6 text-center text-sm text-gray-500">
           © {new Date().getFullYear()} Reparaciones Simples del Hogar. Todos los derechos reservados.
+          {" · "}<Link href="/privacidad" className="text-gray-400 underline hover:text-white">Privacidad</Link>
           {" · "}Sitio hecho por{" "}
           <a
             href="https://ap-cm.vercel.app/"
